@@ -3,3 +3,4 @@ Implementation of feature3
 *** Details ****
 This is a shared feature with multiple contributors
 Modified by contributor A
+Modified by contributor B
