@@ -1,0 +1,4 @@
+Implementation of feature1
+
+*** Details ****
+Feature 1 edits your texts
